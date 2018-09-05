@@ -6,7 +6,8 @@ There are a lot of assets out there for people to learn how to code - whether th
 * Which ones are good? 
 * Which ones are most likely to meet my needs? 
 * Is there a good progression from one level to another? 
-* Is the site up to date?<br>
+* Is the site up to date?
+
 Those are the questions _Learning to Code_ tries to answer.
 
 **How does _Learning to Code_ work?**
